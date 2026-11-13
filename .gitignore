@@ -9,3 +9,8 @@ research/mid-year-results-wording.md
 
 # Fichiers de verrou Office
 ~$*
+
+# Données brutes du sondage et livrables d'analyse — dépôt public, ne pas publier
+research/data/
+research/analysis-output/
+research/launch-email.md
